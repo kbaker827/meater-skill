@@ -1,5 +1,7 @@
 # Meater Skill for OpenClaw
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Monitor Meater wireless meat thermometers (Original, Plus, Block, Pro) via **Bluetooth** (direct) or **WiFi/Cloud** (remote).
 
 ## What is OpenClaw?
